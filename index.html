@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Multiple Sites Automatically</title>
+</head>
+<body>
+    <h1>Opening sites...</h1>
+
+    <script>
+        const urls = [
+            'https://www.google.com',
+            'https://www.youtube.com',
+            'https://www.github.com',
+            'https://www.reddit.com',
+            'https://www.stackoverflow.com',
+            'https://www.wikipedia.org',
+            'https://www.twitter.com',
+            'https://www.facebook.com'
+        ];
+
+        // Open each URL in a new tab automatically
+        urls.forEach(url => {
+            window.open(url, '_blank');
+        });
+    </script>
+</body>
+</html>
